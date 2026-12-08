@@ -11,10 +11,9 @@
 ## Proof
 
 <p align="center">
-  <video width="100%" controls preload="metadata">
-    <source src="assets/5_6107140781322019368.mp4" type="video/mp4">
-    Your browser does not support video playback.
-  </video>
+  <a href="assets/5_6107140781322019368.mp4">
+    <img src="https://img.shields.io/badge/▶_WATCH_VIDEO-red?style=for-the-badge" alt="Watch Video">
+  </a>
 </p>
 
 ## Overview
