@@ -11,9 +11,9 @@
 ## Proof
 
 <p align="center">
-  <a href="assets/5_6107140781322019368.mp4">
-    <img src="https://img.shields.io/badge/▶_WATCH_VIDEO-red?style=for-the-badge" alt="Watch Video">
-  </a>
+  <video width="100%" controls>
+    <source src="https://github.com/OxE8/fb-android-login-graphql/blob/main/assets/5_6107140781322019368.mp4" type="video/mp4">
+  </video>
 </p>
 
 ## Overview
