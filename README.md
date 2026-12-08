@@ -9,7 +9,7 @@
 
 ```
 
-# Proof
+## Proof
 
 
 <p align="center">
