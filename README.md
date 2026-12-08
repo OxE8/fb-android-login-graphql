@@ -8,6 +8,14 @@
    Version : 589.0.0.103.55
 ```
 
+## Proof
+
+<p align="center">
+  <a href="assets/5_6107140781322019368.mp4">
+    <img src="https://img.shields.io/badge/▶_Play_Video-red?style=for-the-badge" alt="Play Video">
+  </a>
+</p>
+
 ## Overview
 
 This repository documents the **undocumented internal GraphQL endpoint** used by the Facebook Android application (`com.facebook.katana`) during the login handshake. The request structure was obtained via traffic interception and static analysis of the native library `libcoldstart.so`, which handles credential encryption and device attestation before the payload is dispatched.
